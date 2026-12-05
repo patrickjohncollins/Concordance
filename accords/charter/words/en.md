@@ -1,5 +1,7 @@
 # Concordance Charter
 
+We pledge to treat ourselves, each other and the world with love, kindness and respect.
+
 *Concordance* (from the Latin for "hearts together") is a way for people to look after each other: sharing what we have, governing fairly what is scarce, and deciding together, in small circles anyone may join and anyone may leave.
 
 Everything here is an attempt to practice love: to share, to respect each other's freedom, and to care for one another. We hope for a world where no one goes unnoticed, conflicts end in repair, and the best things in life are given rather than sold. It grows from the small places where we live.
