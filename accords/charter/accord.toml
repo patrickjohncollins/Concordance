@@ -1,10 +1,10 @@
 name = "Concordance Charter"
 slug = "charter"
 kind = "root"
-version = 2
+version = 3
 licence = "CC-BY-SA-4.0"
-change-note = "Simplified from version 1: detail moved into accords and the app; principles renamed; confidentiality and faith welcome added."
-history = ["history/v1.md"]
+change-note = "Opens with a pledge to treat ourselves, each other and the world with love, kindness and respect."
+history = ["history/v1.md", "history/v2.md"]
 
 [provisions]
 records = ["circle.founded", "member.introduced", "member.welcomed", "accord.signed", "member.left", "proposal.opened", "proposal.comment", "proposal.agreed"]
