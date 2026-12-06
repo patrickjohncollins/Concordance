@@ -70,8 +70,8 @@ Anyone may contribute: code, specs, accords, translations, stories, or comments 
 - **Answer an open question** from the [plan](design/plan.md#open-questions).
 - **Write a story** of care in your own place.
 
-Changes to the Charter and accords are agreed the way the Charter says: listening first, then agreement everyone taking part can live with. Each commit carries a sign-off line (`git commit -s`), which signs the Public Domain accord. [`CONTRIBUTING.md`](CONTRIBUTING.md) has the details.
+Changes to the Charter and accords are agreed the way the Charter says: listening first, then agreement everyone taking part can live with. Each commit carries a sign-off line (`git commit -s`), which signs the Charter Gift accord. [`CONTRIBUTING.md`](CONTRIBUTING.md) has the details.
 
-## Public domain
+## Charter Gift
 
-Everything here, code and documents alike, is dedicated to the public domain under CC0 1.0 Universal (CC0-1.0). Anyone may use, change and share it without asking. The name Concordance carries no trademark. Contributions are given on the same terms. See [`PUBLIC-DOMAIN.md`](PUBLIC-DOMAIN.md) and the [Public Domain accord](accords/public-domain/).
+Concordance belongs to the concordant. Everything here, code and documents alike, is given freely to anyone who keeps the Charter, under the Concordance Charter Gift: use it, change it and share it, and pass it on the same way. The name Concordance carries no trademark. Contributions are given on the same terms. See [`CHARTER-GIFT.md`](CHARTER-GIFT.md) and the [Charter Gift accord](accords/charter-gift/).

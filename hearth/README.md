@@ -1,3 +1,3 @@
 # hearth
 
-Hearth image and pairing (CC0-1.0). Nothing here yet.
+Hearth image and pairing (Concordance Charter Gift). Nothing here yet.

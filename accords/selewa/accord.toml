@@ -5,7 +5,7 @@ version = 0
 status = "seed"
 grows-from = "charter >= 2"
 requires = ["standards >= 1"]
-licence = "CC0-1.0"
+licence = "LicenseRef-Concordance-Charter-Gift-1"
 language-tag = "art-x-selewa"
 
 [provisions.sounds]

@@ -320,4 +320,4 @@ These are named in Concordance's documents, but we have not yet found a source w
 
 ## Licence
 
-This page is dedicated to the public domain under [CC0-1.0](LICENSE), like the rest of Concordance (see [PUBLIC-DOMAIN.md](PUBLIC-DOMAIN.md)). The works it lists keep their own licences and copyrights.
+This page is given under the [Concordance Charter Gift](LICENSE), like the rest of Concordance (see [CHARTER-GIFT.md](CHARTER-GIFT.md)). The works it lists keep their own licences and copyrights.

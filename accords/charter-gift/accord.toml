@@ -1,0 +1,27 @@
+name = "Charter Gift"
+slug = "charter-gift"
+kind = "practice"
+version = 2
+grows-from = "charter >= 2"
+licence = "LicenseRef-Concordance-Charter-Gift-1"
+change-note = "Replaces the Licensing accord: everything is given freely to anyone who keeps the Charter, passed on the same way, and the name carries no trademark."
+
+[provisions]
+gift = "LicenseRef-Concordance-Charter-Gift-1"
+condition = "keep the charter"
+pass-on = "same terms"
+inbound-equals-outbound = true
+trademark = "none"
+records = ["accord.signed"]
+
+[[provisions.rules]]
+kind = "promise"
+says = "contributors confirm each contribution is theirs to give"
+
+[[provisions.rules]]
+kind = "promise"
+says = "contributions are given under the Charter Gift"
+
+[[provisions.rules]]
+kind = "promise"
+says = "the works we learn from are credited"

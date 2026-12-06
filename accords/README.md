@@ -18,7 +18,7 @@ Provisions are language-neutral and use only the building blocks defined in the 
 | `mutual-aid` | Everyday |
 | `gifting` | Everyday |
 | `work-day` | Everyday |
-| `public-domain` | Practice |
+| `charter-gift` | Practice |
 | `standards` | Practice |
 | `pattern-sharing` | Practice |
 | `selewa` | Practice (seed) |

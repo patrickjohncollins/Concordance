@@ -6,7 +6,7 @@ Working plan for Concordance, carried over from the design doc of 2026-11-22.
 
 These steps come before any code, in this order.
 
-- [x] Choose the licence for code, specs and charter. (Decision 0005, superseded by decision 0007: everything dedicated to the public domain under CC0-1.0.)
+- [x] Choose the licence for code, specs and charter. (Decision 0005, superseded by decision 0007: everything given under the Concordance Charter Gift, free to anyone who keeps the Charter.)
 - [ ] Form the stewards' circle: who starts it, how stewards join and leave, and how many signatures a release needs.
 - [ ] Adapt the charter for the stewards' circle, adding how code changes and releases are agreed and signed.
 - [x] Set up the repository with the agreed layout (github.com/patrickjohncollins/Concordance, 2026-11-23).
@@ -45,7 +45,7 @@ v0 does exactly what the charter needs and nothing more: identity, joining, sign
 - [ ] Which reference board for the first hearth image, given availability and price in different countries?
 - [ ] Who maintains the community relay list, and how are relays added or removed?
 - [ ] How do maintainers sign releases, and how does that group change over time?
-- [x] Which open licence? Resolved by decision 0007: public domain (CC0-1.0).
+- [x] Which open licence? Resolved by decision 0007: the Concordance Charter Gift.
 - [ ] How do circles find each other for federation without a central directory?
 - [ ] How does a steward's role for paper members stay accountable?
 - [ ] Which first languages after English, and who translates?

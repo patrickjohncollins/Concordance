@@ -4,7 +4,7 @@ kind = "practice"
 version = 1
 grows-from = "charter >= 2"
 excludes = ["anonymity", "high-risk"]
-licence = "CC0-1.0"
+licence = "LicenseRef-Concordance-Charter-Gift-1"
 
 [provisions]
 shares = "aggregates only, chosen per item by the circle"

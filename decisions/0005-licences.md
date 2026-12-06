@@ -1,6 +1,6 @@
 # Licences
 
-Status: Superseded by decision 0007 (public domain), 2026-12-05. Accepted earlier by the stewards' circle of one, 2026-11-22.
+Status: Superseded by decision 0007 (Charter Gift), 2026-12-05. Accepted earlier by the stewards' circle of one, 2026-11-22.
 
 ## Context
 

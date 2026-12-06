@@ -3,7 +3,7 @@ slug = "gifting"
 kind = "everyday"
 version = 1
 grows-from = "charter >= 2"
-licence = "CC0-1.0"
+licence = "LicenseRef-Concordance-Charter-Gift-1"
 
 [provisions]
 resources = ["item (one-off)"]
