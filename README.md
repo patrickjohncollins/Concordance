@@ -20,6 +20,16 @@ Concordance has three parts:
 
 In its own language, Selewa, Concordance is called *Selewa*. The language's seed is in [`accords/selewa/`](accords/selewa/).
 
+## What's new here
+
+Almost nothing in Concordance is new on its own. Its ideas come from many traditions of sharing, deciding and repair (see [`SOURCES.md`](SOURCES.md)), and its tool stands on local-first and peer-to-peer work by others. What is new is how they are joined:
+
+- **Promises, not commands.** Every rule in an accord has a kind: a promise, a freedom, a request, a hope or a protection. The app reminds people of promises but never enforces them; only protections can stop anyone, and each one says who it protects. Most software that holds a group's rules enforces them. Concordance holds the rules and enforces only what keeps people safe. See "Provision kinds" in the [accord format](rfc/drafts/accord-format.md).
+- **Nothing to keep score with.** The data has no prices, balances, counts of giving or records of who didn't come, and tests check that it never will.
+- **Agreements that also set up the tool.** Accords are signed words that configure the app, grow from one another like a family of licences, and pass their safety rules down to every accord beneath them.
+
+Two ideas go further and are still research: signing an agreement's meaning rather than its words, so no translation can soften it, and Selewa, a shared language that agreements can be written in.
+
 ## Where things stand
 
 There is no code yet. Everything here is a draft: the Charter (now at version 3), the accords, the RFCs and the design. The work is spec first, so every behavior is written down and checkable before anything is built.
