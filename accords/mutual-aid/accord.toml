@@ -9,11 +9,30 @@ licence = "CC-BY-SA-4.0"
 resources = ["help request"]
 records = ["need.posted", "need.answered", "need.done", "checkin.consented", "checkin.made", "thanks.given"]
 roles = ["coordinator"]
-rules = [
-  "urgent requests are shown to the whole circle",
-  "the check-on-me list is opt-in and visible only to coordinators",
-  "need first when several requests compete",
-]
 prompts = ["a request with no reply after a day", "a member on the check-on-me list not heard from in a while"]
 views = ["requests", "check-on-me list (coordinators)"]
 privacy = "circle; requests may be addressed to named members"
+
+[[provisions.rules]]
+kind = "freedom"
+says = "anyone can ask for help, and urgent requests are shown to the whole circle"
+
+[[provisions.rules]]
+kind = "promise"
+says = "someone answers soon, even if the answer is no"
+open = "how soon: the circle decides; the reminder after a day is a default the circle can change"
+
+[[provisions.rules]]
+kind = "promise"
+says = "need first when several requests compete"
+open = "whose need is greatest: the people involved decide"
+
+[[provisions.rules]]
+kind = "protection"
+says = "the check-on-me list is opt-in and visible only to coordinators"
+protects = "members on the list: their consent and privacy"
+
+[[provisions.rules]]
+kind = "protection"
+says = "no one keeps score: no counts of help given or received are kept or shown"
+protects = "everyone, from being scored"

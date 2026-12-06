@@ -8,9 +8,18 @@ licence = "CC-BY-SA-4.0"
 [provisions]
 resources = ["item (one-off)"]
 records = ["offer.posted", "need.posted", "gift.given", "thanks.given"]
-rules = [
-  "the giver chooses who receives; first to ask by default",
-  "gifts are not resold",
-]
 views = ["offers and needs"]
 privacy = "circle"
+
+[[provisions.rules]]
+kind = "freedom"
+says = "the giver chooses who receives; first to ask by default"
+
+[[provisions.rules]]
+kind = "promise"
+says = "gifts are not resold"
+
+[[provisions.rules]]
+kind = "protection"
+says = "gifts are recorded as thanks, never as debts: no balances owed are kept or shown"
+protects = "giver and receiver, from owing"

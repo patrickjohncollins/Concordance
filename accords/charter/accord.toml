@@ -9,11 +9,26 @@ history = ["history/v1.md", "history/v2.md"]
 [provisions]
 records = ["circle.founded", "member.introduced", "member.welcomed", "accord.signed", "member.left", "proposal.opened", "proposal.comment", "proposal.agreed"]
 roles = ["safety lead"]
-rules = [
-  "membership: an introduction and a welcome from a member who has met the newcomer",
-  "decisions: small matters proceed unless a concern is raised; bigger matters need agreement everyone taking part can live with",
-  "safety: concerns about a child or vulnerable adult go to the safety lead, and to authorities where the law requires",
-  "exit: any member may leave at any time and export their history",
-]
 privacy = "circle"
 cannot-be-overridden = ["safety", "exit", "export", "privacy of private records"]
+
+[[provisions.rules]]
+kind = "protection"
+says = "membership: an introduction and a welcome from a member who has met the newcomer"
+protects = "members, from people joining unseen"
+
+[[provisions.rules]]
+kind = "protection"
+says = "decisions: small matters proceed unless a concern is raised; bigger matters need agreement everyone taking part can live with"
+protects = "each member's say: no change binds anyone until the circle records agreement"
+open = "what is small and what is bigger: the circle decides"
+
+[[provisions.rules]]
+kind = "protection"
+says = "safety: concerns about a child or vulnerable adult go to the safety lead, and to authorities where the law requires"
+protects = "children and vulnerable adults"
+
+[[provisions.rules]]
+kind = "protection"
+says = "exit: any member may leave at any time and export their history"
+protects = "each member's freedom to leave"
