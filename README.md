@@ -2,30 +2,66 @@
 
 *Concordance* (from the Latin for "hearts together") is a way for people to look after each other: sharing what we have, governing fairly what is scarce, and deciding together, in small circles anyone may join and anyone may leave.
 
-It has three parts:
+It begins with a pledge, the first line of the Charter: *we pledge to treat ourselves, each other and the world with love, kindness and respect.*
 
-- **The Charter**, the root accord every circle shares: [`accords/charter/words/en.md`](accords/charter/words/en.md)
-- **Accords**, agreements for particular purposes that grow from the Charter: [`accords/`](accords/)
-- **The tool**, an open, peer-to-peer app and the hearths that carry it, specified in draft RFCs: [`rfc/`](rfc/)
+## Why it exists
+
+We became human by caring for each other, and we can stay human the same way. That care is still everywhere, in a pantry on a street corner, a work day in a valley, a neighbor's knock on a hot afternoon. But it is scattered and fragile, and more of what we need is bought rather than given.
+
+Concordance is an attempt to gather it again: not by going back, and not by waiting for someone in charge, but by people in small circles choosing to look after each other, joining with other circles, and passing it on. The longer telling is in [The Story of Concordance](stories/the-story-of-concordance.md), and [Who Knocks](stories/who-knocks.md) shows what it might feel like in one person's life.
+
+## What it is
+
+Concordance has three parts:
+
+- **The Charter**, the root accord every circle shares: seven principles, how we live, how we decide, and what we do when things go wrong. Read it in [`accords/charter/words/en.md`](accords/charter/words/en.md).
+- **Accords**, agreements for particular purposes that grow from the Charter, such as Mutual Aid, Gifting and Work Day. A circle adopts the Charter first, then the accords that fit it. See [`accords/`](accords/).
+- **The tool**, an open, local-first, peer-to-peer app and the small home servers ("hearths") that carry it. Each member holds their own keys, every record is signed, and there is no central server. Anyone can take part without it. It is specified in draft RFCs in [`rfc/`](rfc/), starting with the [overview](rfc/drafts/overview.md).
 
 In its own language, Selewa, Concordance is called *Selewa*. The language's seed is in [`accords/selewa/`](accords/selewa/).
+
+## Where things stand
+
+There is no code yet. Everything here is a draft: the Charter (now at version 3), the accords, the RFCs and the design. The work is spec first, so every behavior is written down and checkable before anything is built.
+
+The first release, v0, does exactly what the Charter needs and nothing more: identity, joining a circle, signing the Charter, proposals, needs and offers, export, and one hearth per circle. It ships the Charter and three everyday accords: Mutual Aid, Gifting and Work Day. It gets there in gated steps, each of which must pass before the next begins:
+
+1. Specs first
+2. A spike with two phones and one hearth
+3. The Rust core library
+4. Native Git hosting, so this repository can move onto Concordance itself
+5. The app
+6. The hearth image
+7. A pilot with three local groups for three months
+
+The full plan, with each step's gate, the planning checklist and the open questions, is in [`design/plan.md`](design/plan.md). The architecture is in [`design/design-2026-11-23.md`](design/design-2026-11-23.md), and the big choices so far (Iroh, Tauri, native Git hosting, licences, RFC naming) are recorded in [`decisions/`](decisions/).
+
+The repository is on GitHub only as a temporary bootstrap. It moves to Concordance once native Git hosting works (see [decision 0001](decisions/0001-bootstrap-on-github.md)).
 
 ## Where things are
 
 | Path | What it holds |
 | --- | --- |
-| `accords/` | The Charter (root accord) and other accords, one folder each |
-| `rfc/` | Requests for Comments: the process (RFC 0) and draft specifications |
-| `design/` | The working plan, the current design document and working notes |
-| `decisions/` | Decision records for major choices |
-| `stories/` | Stories that carry the idea |
-| `spec/` | Protocol specs, behavior specs and conformance vectors (to come) |
-| `core/`, `app/`, `hearth/`, `sim/` | Code (to come) |
+| [`accords/`](accords/) | The Charter (root accord) and other accords, one folder each |
+| [`rfc/`](rfc/) | Requests for Comments: the process ([RFC 0](rfc/0000-process.md)) and draft specifications |
+| [`design/`](design/) | The working plan, the current design document and working notes |
+| [`decisions/`](decisions/) | Decision records for major choices |
+| [`stories/`](stories/) | Stories that carry the idea |
+| [`spec/`](spec/) | Protocol specs, behavior specs and conformance vectors (to come) |
+| `core/`, `app/`, `hearth/`, `sim/` | Code: the Rust core, the app, the hearth image and the network simulator (to come) |
+| [`SOURCES.md`](SOURCES.md) | Sources and acknowledgements: the traditions, research and writing Concordance draws on |
 
-## Status
+## Taking part
 
-Everything here is a draft. The repository is hosted on GitHub as a temporary bootstrap; it moves to Concordance itself once native Git hosting works (see `decisions/0001-bootstrap-on-github.md`).
+Anyone may contribute: code, specs, accords, translations, stories, or comments on draft RFCs. Some good places to start:
+
+- **Read the Charter** and tell us what is unclear, or what doesn't fit where you live.
+- **Comment on a draft RFC** in [`rfc/drafts/`](rfc/drafts/), or help with the next specs in the plan: identity, device delegation, records and Charter signing.
+- **Answer an open question** from the [plan](design/plan.md#open-questions).
+- **Write a story** of care in your own place.
+
+Changes to the Charter and accords are agreed the way the Charter says: listening first, then agreement everyone taking part can live with. Each commit carries a sign-off line (`git commit -s`), which signs the Licensing accord. [`CONTRIBUTING.md`](CONTRIBUTING.md) has the details.
 
 ## Licences
 
-Code: AGPL-3.0-or-later. Charter, accords, RFCs and documents: CC-BY-SA-4.0. See [`LICENSING.md`](LICENSING.md) and the Licensing accord.
+Code is shared under the GNU Affero General Public License, version 3 or later (AGPL-3.0-or-later). The Charter, accords, RFCs, specs, stories and other documents are shared under Creative Commons Attribution-ShareAlike 4.0 (CC-BY-SA-4.0). Contributions are shared on the same terms. See [`LICENSING.md`](LICENSING.md) and the [Licensing accord](accords/licensing/).
