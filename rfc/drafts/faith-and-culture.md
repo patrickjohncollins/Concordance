@@ -26,3 +26,5 @@ Concordance aims to be compatible with every faith and none, as far as that is p
 - **Single-gender gatherings:** the network stays open to all, while individual circles may serve a particular group by choice, as women's or men's groups already do.
 - **Differing teachings on sexuality and family:** the Charter's "never against anyone" and safety rules mean no member may be excluded or harassed for who they are, even where circles hold different beliefs.
 - **Mixed circles:** members of different faiths share a circle by respecting each other's practices rather than adopting any one set.
+
+**Sources.** The faith traditions that shaped Concordance, and the works behind them, are credited in [SOURCES.md](../../SOURCES.md).
