@@ -12,4 +12,4 @@ Dedicate all code, the Charter, accords, RFCs, specs and other documents to the 
 
 ## Consequences
 
-Anyone may use, change, sell or close any version, including as a hosted service; nothing forces changes to be shared back. Concordance relies on the Charter, not on licence terms, to keep its work open. Text adapted from works under other licences (for example CC BY-SA sources in SOURCES.md) keeps its original terms and must be marked where it appears.
+Anyone may use, change, sell or close any version, including as a hosted service; nothing forces changes to be shared back. Concordance relies on the Charter, not on licence terms, to keep its work open. The works in SOURCES.md are sources of ideas, credited and quoted briefly under fair use; they keep their own licences.

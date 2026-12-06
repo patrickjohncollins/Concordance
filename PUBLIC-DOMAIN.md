@@ -11,4 +11,4 @@ Full text: [`LICENSE`](LICENSE). Anyone may use, change and share any of it, for
 
 Contributions are given on the same terms ("inbound equals outbound"). See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
-**Others' works.** Text adapted from works under other licences, such as the CC BY-SA sources listed in [`SOURCES.md`](SOURCES.md), keeps the terms it came with and is marked where it appears. The works SOURCES.md lists keep their own licences and copyrights.
+**Sources.** The works listed in [`SOURCES.md`](SOURCES.md) are sources of ideas, credited there and quoted briefly under fair use. They keep their own licences and copyrights.

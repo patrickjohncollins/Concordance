@@ -4,7 +4,7 @@ Anyone may contribute: code, specs, accords, translations, stories, or comments 
 
 ## Signing off
 
-By contributing, you sign the Public Domain accord: you confirm the contribution is yours to give, and you dedicate it to the public domain under CC0 1.0, like everything else here. If you adapt text from someone else's work, mark it and keep the terms it came with.
+By contributing, you sign the Public Domain accord: you confirm the contribution is yours to give, and you dedicate it to the public domain under CC0 1.0, like everything else here. Credit the works you learn from in SOURCES.md.
 
 Until Concordance can record this with your own key, add a sign-off line to each commit:
 
