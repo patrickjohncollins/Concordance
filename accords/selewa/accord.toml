@@ -14,7 +14,7 @@ consonants = ["p", "t", "k", "m", "n", "s", "l", "w", "y", "h"]
 syllable = "C?V(n)?"
 stress = "first syllable of a root"
 
-[provisions.rules]
+[provisions.grammar]
 roots_never_change = true
 compounding = "modifier first, head last"
 relative_clauses = "after the noun, introduced by li"

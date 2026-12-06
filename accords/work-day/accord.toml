@@ -10,11 +10,25 @@ also-known-as = ["dugnad", "minga", "gotong royong", "bayanihan", "shramadana", 
 resources = ["task slots (shared)", "tools and materials (offered)"]
 records = ["workday.proposed", "workday.joined", "item.offered", "workday.held", "thanks.given"]
 roles = ["host", "task lead", "meal lead", "safety"]
-rules = [
-  "a household agrees before work on its home",
-  "a safety briefing before tool use",
-  "work days for those most in need come first",
-]
 prompts = ["reminder the day before", "suggest the next work day afterward"]
 views = ["work day page", "task board", "meal list"]
 privacy = "circle (open to invited guests)"
+
+[[provisions.rules]]
+kind = "protection"
+says = "a household agrees before work on its home"
+protects = "the household: its consent"
+
+[[provisions.rules]]
+kind = "protection"
+says = "no record is kept of who did not come"
+protects = "those who could not come"
+
+[[provisions.rules]]
+kind = "promise"
+says = "a safety briefing before tool use"
+
+[[provisions.rules]]
+kind = "promise"
+says = "work days for those most in need come first"
+open = "who is most in need: the circle decides"

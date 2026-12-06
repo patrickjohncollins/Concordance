@@ -44,7 +44,7 @@ The Charter is the root accord; every other accord grows from it or from another
 
 Safety flows down the tree: every Care accord inherits safeguarding, and every Rights circle inherits High Risk. "Requires" links keep combinations sound. A new circle needs only the Charter, Mutual Aid, Gifting and Work Day; the rest grows when needed. Every accord passes the five tests, so there is no marketplace or ranking accord.
 
-**Words and provisions** Each accord carries the same agreement in two forms, as Creative Commons licences do: the words members read and sign, and structured provisions the app reads. Provisions combine only a fixed vocabulary of building blocks (resources with uses, records, roles, declarative rules, privacy levels, prompts and standard views), so an accord can never run arbitrary code. When a circle adopts an accord, the app assembles its screens and rules from the provisions. Example, the Work Day accord:
+**Words and provisions** Each accord carries the same agreement in two forms, as Creative Commons licences do: the words members read and sign, and structured provisions the app reads. Provisions combine only a fixed vocabulary of building blocks (resources with uses, records, roles, declarative rules (each of one kind; see below), privacy levels, prompts and standard views), so an accord can never run arbitrary code. When a circle adopts an accord, the app assembles its screens and rules from the provisions. Example, the Work Day accord:
 
 ```
 grows-from: charter v2 or later
@@ -53,14 +53,51 @@ resource: task slots (shared), tools and materials (offered)
 records: workday.proposed, workday.joined, item.offered,
          workday.held, thanks.given
 roles: host, task lead, meal lead, safety
-rules: a household agrees before work on its home;
-       safety briefing before tool use
+rules:
+  protection: a household agrees before work on its home
+              (protects: the household)
+  protection: no record is kept of who did not come
+              (protects: those who could not come)
+  promise:    a safety briefing before tool use
+  promise:    work days for those most in need come first
 prompts: reminder the day before; suggest the next one afterward
 views: work day page, task board, meal list
 privacy: circle (open to invited guests)
 ```
 
-Words and provisions must match: when either changes, the app shows the provision change in plain language beside the wording, and members agree to both. An AI assistant may draft provisions from the words; people check and agree them. Provisions merge down the tree, and those from the Charter (safety, free exit, export) can't be switched off.
+**Provision kinds: promises, not commands** Every rule in an accord carries one kind, and the kind decides what the app may do with it. This is how the Charter's restraint is kept in the format itself rather than left to the habits of whoever runs the app: a line can only be enforced if the agreement says, in so many words, that it is a protection.
+
+| Kind | Words usually begin | What the app does | What the app may never do |
+| --- | --- | --- | --- |
+| `promise` | "We promise", "we", "each of us" | Reminds, records what was done, thanks | Block anything; record or show who didn't keep it |
+| `freedom` | "We can", "anyone can" | Makes it easy | Require it |
+| `request` | "We ask" | Shows the request to those it names | Treat a no as a failure, or keep a record of who said no |
+| `hope` | "We hope" | Keeps it visible | Measure it or prompt anyone about it |
+| `protection` | "No one", "only", "never", "before" | Enforces it: refuses a record, keeps something private, routes a concern | Enforce anything beyond what it protects |
+
+Five rules keep the kinds honest:
+
+1. **Only protections block.** A rule of any other kind may never cause a peer to refuse a record or the app to stop an action. A provision that would do so fails the automatic checks.
+2. **A protection names who it protects, and the app must be able to keep it.** Each protection carries a `protects` field naming the people or the thing it keeps safe: someone's safety, privacy, consent or freedom to leave. It must be something the app itself can enforce, such as keeping a record private, refusing a record without consent, or sending a concern to the safety lead. A safety practice the app cannot see, such as a briefing before tool use, is a promise with a reminder, not a protection.
+3. **A promise leaves no record of failure.** No provision may record or show that someone missed, declined or did not keep a promise. Prompts may notice that a request is unanswered; they attach to the request, never to a person.
+4. **Open words stay open.** When the words leave something to judgment ("soon", "fairly", "when we can", "greatest need"), the provision does not turn it into a number. It carries `open`, saying what is left to the circle, and the app puts that question to people instead of deciding it. A default the app uses meanwhile, such as a reminder after a day, is a setting the circle can change, never a rule.
+5. **Changing a kind is a change of meaning.** A proposal that changes a rule's kind shows it in plain language ("this would now be enforced", "this would no longer be enforced") and is always a bigger matter, needing agreement everyone taking part can live with. Protections inherited from the Charter can't be made any other kind by an accord beneath it.
+
+In `accord.toml`, each rule is an entry with its kind:
+
+```toml
+[[provisions.rules]]
+kind = "protection"
+says = "a household agrees before work on its home"
+protects = "the household"
+
+[[provisions.rules]]
+kind = "promise"
+says = "work days for those most in need come first"
+open = "who is most in need: the circle decides"
+```
+
+Words and provisions must match: when either changes, the app shows the provision change in plain language beside the wording, and members agree to both. An AI assistant may draft provisions from the words; people check and agree them. Provisions merge down the tree, and those from the Charter (safety, free exit, export) can't be switched off or changed to another kind.
 
 **Storage** An accord is a small bundle: `accord.toml` (name, version, grows-from range, requires, licence, change note, provisions) and `words/<language>.md` for each translation, all sharing one language-neutral set of provisions. Its BLAKE3 hash, over a canonical form, is the version's identity. The shared accord library is a Git repository in the Knowledge Commons, hosted on Concordance: each accord a folder, each agreed version a commit, adapted versions from different circles and cultures as branches. Phones keep the accords their circles use; hearths keep every version ever adopted. No version is deleted while anything points to it, and none is edited in place.
 
@@ -79,7 +116,7 @@ Words and provisions must match: when either changes, the app shows the provisio
 2. Start from the nearest accord, which the new one grows from.
 3. Write the words together, as an Automerge draft.
 4. Draft provisions from the words, with AI help, checked by members.
-5. Automatic checks: only known building blocks, nothing overriding the root, requirements met, the five tests passed.
+5. Automatic checks: only known building blocks, every rule has a kind, only protections block, each protection names what it protects, no promise records a failure, nothing overriding the root, requirements met, the five tests passed.
 6. Try it, if it's safe to try; adjust.
 7. Agree, sign and adopt; then, if the circle wishes, share it to the library under an open licence. Library stewards review lightly, and carefully for anything touching care, children, safety or high-risk use.
 

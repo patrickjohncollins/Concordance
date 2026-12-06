@@ -9,7 +9,11 @@ licence = "CC-BY-SA-4.0"
 licences = { code = "AGPL-3.0-or-later", documents = "CC-BY-SA-4.0" }
 inbound-equals-outbound = true
 records = ["accord.signed"]
-rules = [
-  "contributors confirm each contribution is theirs to give",
-  "contributions are shared under the licences above",
-]
+
+[[provisions.rules]]
+kind = "promise"
+says = "contributors confirm each contribution is theirs to give"
+
+[[provisions.rules]]
+kind = "promise"
+says = "contributions are shared under the licences above"

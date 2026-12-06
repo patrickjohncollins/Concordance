@@ -10,7 +10,7 @@ Each accord is a folder:
   words/en.md     the words members read and sign (one file per language)
 ```
 
-Provisions are language-neutral and use only the building blocks defined in the accord-format RFC.
+Provisions are language-neutral and use only the building blocks defined in the accord-format RFC. Every rule carries a kind (`promise`, `freedom`, `request`, `hope` or `protection`), and only a protection can ever stop anyone; each protection says who it protects. See "Provision kinds" in `rfc/drafts/accord-format.md`.
 
 | Accord | Kind |
 | --- | --- |

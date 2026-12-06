@@ -30,13 +30,15 @@ Each becomes an accord: Selewa Core, plus script and voice accords that circles 
 
 **Words become provisions.** A text in precise Selewa can be compiled into an accord's provisions, so the words people sign and the rules the app applies are one text. Accords are built from promises, not commands:
 
-| Kind | What the tool does |
+| Kind (`accord.toml`) | What the tool does |
 | --- | --- |
-| We promise | Reminds, records, celebrates; never blocks |
-| We can | Makes it easy |
-| We ask | Shows the request; anyone may say no |
-| We hope | Keeps it visible |
-| Protection | Enforced, and only to protect people (privacy by encryption) |
+| We promise (`promise`) | Reminds, records, celebrates; never blocks |
+| We can (`freedom`) | Makes it easy |
+| We ask (`request`) | Shows the request; anyone may say no |
+| We hope (`hope`) | Keeps it visible |
+| Protection (`protection`) | Enforced, and only to protect people (privacy by encryption) |
+
+The kinds are defined, with the checks that keep them honest, in the `accord-format` draft.
 
 Example, from Work Day: *"We promise: each season, we gather for one work day. Whoever can, comes. Whoever cannot, is not blamed."* compiles to a recurring event, an optional RSVP, thanks for those who came, and a protection: no record of absence.
 
