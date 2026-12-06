@@ -39,7 +39,7 @@ The Charter is the root accord; every other accord grows from it or from another
     - **Peace and justice:** Welcome, Rights (requires High Risk), Peacemaking
     - **Meaning:** Faith or Practice
     - **Resilience:** Preparedness
-  - **Practice accords:** Open Dispute Hour, Anonymity (with High Risk), Bridge, Common Purse, Mentoring, Pattern Sharing (not available with Anonymity or High Risk)
+  - **Practice accords:** Circle, Open Dispute Hour, Anonymity (with High Risk), Bridge, Common Purse, Mentoring, Pattern Sharing (not available with Anonymity or High Risk)
   - **Linking accords:** Federation (with Crisis Response, which requires Preparedness; Seeding; Exchange)
 
 Safety flows down the tree: every Care accord inherits safeguarding, and every Rights circle inherits High Risk. "Requires" links keep combinations sound. A new circle needs only the Charter, Mutual Aid, Gifting and Work Day; the rest grows when needed. Every accord passes the five tests, so there is no marketplace or ranking accord.

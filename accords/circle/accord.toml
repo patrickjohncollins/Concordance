@@ -1,0 +1,67 @@
+name = "Circle"
+slug = "circle"
+kind = "practice"
+version = 1
+grows-from = "charter >= 3"
+licence = "CC-BY-SA-4.0"
+change-note = "First version: what a circle is for, where it meets, how it shares the work, welcomes, renews, and seeds, rests or ends."
+
+[provisions]
+records = ["circle.purpose.changed", "member.renewed", "circle.rested", "circle.woke", "circle.closing", "circle.closed"]
+roles = ["coordinator"]
+prompts = ["the yearly gathering", "newcomers from the last three months pass a quarter of the circle", "the circle nears its seeding size"]
+views = ["circle page (purpose, place, when we meet)"]
+privacy = "circle; the purpose and place may be shown to visitors"
+
+[[provisions.rules]]
+kind = "protection"
+says = "the circle's purpose is written at founding and changed only by agreement"
+protects = "each member: the circle stays what they joined"
+
+[[provisions.rules]]
+kind = "promise"
+says = "at least two members share coordinating for the first year"
+
+[[provisions.rules]]
+kind = "promise"
+says = "a place to meet that anyone in the circle may come to without asking"
+open = "where: the circle decides"
+
+[[provisions.rules]]
+kind = "protection"
+says = "anyone may say they are stretched thin, and their share is lightened without question"
+protects = "members, from burning out"
+
+[[provisions.rules]]
+kind = "promise"
+says = "when newcomers from the last three months are more than a quarter of the circle, we meet them before welcoming more"
+open = "the share and the window: the circle decides; a quarter over three months is a default"
+
+[[provisions.rules]]
+kind = "protection"
+says = "the welcome pace is a note, never a block on a welcome"
+protects = "newcomers: the Charter's open door"
+
+[[provisions.rules]]
+kind = "promise"
+says = "a yearly gathering to renew our pledge and look again at our purpose"
+open = "whether membership lapses if not renewed: not yet decided; until then renewal is a celebration only"
+
+[[provisions.rules]]
+kind = "protection"
+says = "no list is kept or shown of who did not renew"
+protects = "those who could not or chose not to"
+
+[[provisions.rules]]
+kind = "promise"
+says = "the circle sets a size at which it talks about seeding a new circle"
+open = "the size: the circle decides; about 150, where members stop knowing each other by name, is the outer default"
+
+[[provisions.rules]]
+kind = "freedom"
+says = "a circle may rest without ending, keeping its members, agreements and records, and wakes when any member calls it; urgent asks still reach it"
+
+[[provisions.rules]]
+kind = "protection"
+says = "a closing circle passes what it holds in trust to another circle; nothing held in trust closes with it"
+protects = "what is held in trust (Charter principle 7)"

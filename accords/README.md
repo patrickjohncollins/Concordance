@@ -18,6 +18,7 @@ Provisions are language-neutral and use only the building blocks defined in the 
 | `mutual-aid` | Everyday |
 | `gifting` | Everyday |
 | `work-day` | Everyday |
+| `circle` | Practice |
 | `licensing` | Practice |
 | `standards` | Practice |
 | `pattern-sharing` | Practice |
