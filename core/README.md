@@ -1,3 +1,3 @@
 # core
 
-Rust core: identity, records, validation, sync, accord engine (AGPL-3.0-or-later). Nothing here yet.
+Rust core: identity, records, validation, sync, accord engine (CC0-1.0). Nothing here yet.

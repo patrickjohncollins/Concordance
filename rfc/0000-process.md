@@ -8,7 +8,7 @@ Status:     Draft
 Intended:   Process
 Authors:    Patrick Collins
 Created:    2026-11-22
-Licence:    CC-BY-SA-4.0
+Licence:    CC0-1.0
 Discussion: stewards' circle
 ```
 

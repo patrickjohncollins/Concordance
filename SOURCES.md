@@ -320,4 +320,4 @@ These are named in Concordance's documents, but we have not yet found a source w
 
 ## Licence
 
-This page is licensed under [CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0.txt), like the rest of Concordance's documents (see [LICENSING.md](LICENSING.md)). The works it lists keep their own licences and copyrights.
+This page is dedicated to the public domain under [CC0-1.0](LICENSE), like the rest of Concordance (see [PUBLIC-DOMAIN.md](PUBLIC-DOMAIN.md)). The works it lists keep their own licences and copyrights.

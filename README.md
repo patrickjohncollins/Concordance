@@ -70,8 +70,8 @@ Anyone may contribute: code, specs, accords, translations, stories, or comments 
 - **Answer an open question** from the [plan](design/plan.md#open-questions).
 - **Write a story** of care in your own place.
 
-Changes to the Charter and accords are agreed the way the Charter says: listening first, then agreement everyone taking part can live with. Each commit carries a sign-off line (`git commit -s`), which signs the Licensing accord. [`CONTRIBUTING.md`](CONTRIBUTING.md) has the details.
+Changes to the Charter and accords are agreed the way the Charter says: listening first, then agreement everyone taking part can live with. Each commit carries a sign-off line (`git commit -s`), which signs the Public Domain accord. [`CONTRIBUTING.md`](CONTRIBUTING.md) has the details.
 
-## Licences
+## Public domain
 
-Code is shared under the GNU Affero General Public License, version 3 or later (AGPL-3.0-or-later). The Charter, accords, RFCs, specs, stories and other documents are shared under Creative Commons Attribution-ShareAlike 4.0 (CC-BY-SA-4.0). Contributions are shared on the same terms. See [`LICENSING.md`](LICENSING.md) and the [Licensing accord](accords/licensing/).
+Everything here, code and documents alike, is dedicated to the public domain under CC0 1.0 Universal (CC0-1.0). Anyone may use, change and share it without asking. The name Concordance carries no trademark. Contributions are given on the same terms. See [`PUBLIC-DOMAIN.md`](PUBLIC-DOMAIN.md) and the [Public Domain accord](accords/public-domain/).
