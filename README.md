@@ -49,7 +49,7 @@ The repository is on GitHub only as a temporary bootstrap. It moves to Concordan
 | [`stories/`](stories/) | Stories that carry the idea |
 | [`spec/`](spec/) | Protocol specs, behavior specs and conformance vectors (to come) |
 | `core/`, `app/`, `hearth/`, `sim/` | Code: the Rust core, the app, the hearth image and the network simulator (to come) |
-| [`SOURCES.md`](SOURCES.md) | The traditions, research and writing Concordance draws on |
+| [`SOURCES.md`](SOURCES.md) | Sources and acknowledgements: the traditions, research and writing Concordance draws on |
 
 ## Taking part
 
