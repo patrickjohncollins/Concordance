@@ -266,6 +266,42 @@ These traditions belong to living peoples. Concordance learns from principles th
 - Christopher Alexander et al., A Pattern Language (Oxford University Press, 1977); [The Oregon Experiment](https://patternlanguage.com/bookstore/oregon-experiment.html); ["A City Is Not a Tree"](https://www.patternlanguage.com/archive/cityisnotatree.html); [The Timeless Way of Building](https://www.dgp.toronto.edu/public_user/modjeska/Cities/alexander.way.intro.quality.html)
 - Alexander's [1996 OOPSLA keynote](https://www.patternlanguage.com/archive/ieee.html); Jane Jacobs, "The Uses of Sidewalks"; Ray Oldenburg on the third place
 
+## Software, protocols and research
+
+Concordance's tool stands on other people's work in peer-to-peer software, programmable governance and language technology. Some of it Concordance may build on; some it learns from by contrast. Where a project made a different choice, the entry says so.
+
+**Signed logs and peer-to-peer communities.** Each person keeps a signed, hash-chained record; every peer checks every record by the same rules; groups keep their data on their own devices.
+- Eric Harris-Braun, Nicolas Luck and Arthur Brock, [Holochain: Scalable Agent-centric Distributed Computing](https://holochain.org/documents/holochain-white-paper-alpha.pdf) (2018); Eric Harris-Braun, [Beyond Byzantium: The Players of Ludos](https://holochain.org/documents/holochain-players-of-ludos.pdf) (2024); [Validation: Assuring Data Integrity](https://developer.holochain.org/concepts/7_validation/), Holochain docs. Holochain's validators eject an author who breaks a rule; Concordance blocks only to keep a protection.
+- Lightningrod Labs, [Moss](https://raw.githubusercontent.com/lightningrodlabs/moss/main/README.md), group workspaces on Holochain; the [Cryptographic Autonomy License](https://heathermeeker.com/2020/02/15/cryptographic-autonomy-license-approved-by-osi/), which guarantees users their own data and keys
+- Dominic Tarr, Erick Lavoie, Aljoscha Meyer and Christian Tschudin, [Secure Scuttlebutt: An Identity-Centric Protocol for Subjective and Decentralized Applications](https://conferences2.sigcomm.org/acm-icn/2019/proceedings/icn19-19.pdf) (ACM ICN 2019), including its warning that "the cocktail of pseudonymity, non-refutability and immutability can be a serious risk to users"; [Manyverse, July 2024](https://www.manyver.se/blog/2024-07-03), on why the project stopped
+- [p2panda](https://github.com/p2panda/p2panda), a Rust toolkit for local-first, peer-to-peer apps on Iroh, with group encryption and per-member permissions
+- [Dark Crystal](https://leastauthority.com/blog/dark-crystal-social-backup-using-magic-wormhole/), social key recovery by Shamir shares among trusted friends
+- [Hylo](https://www.hylo.com/about), open-source coordination for groups since 2012; [Bonfire](https://bonfirenetworks.org/posts/introducing-circles-and-boundaries/), federated communities with "circles and boundaries" (its circles are lists of people, not Concordance's circles)
+
+**Āhau and Māori data sovereignty in software.** Whakapapa, tribal registries and archives held by whānau, hapū and iwi on their own devices and community pātaka, under their own kaitiaki.
+- [Āhau](https://ahau.io/features-anei-nga-hua) and its [community guide](https://assets.nationbuilder.com/tetaurawhiri/pages/28030/attachments/original/1661829346/Ahau_-_Preserving_your_stories__protecting_your_data.pdf); Maria Slade, ["Digital taonga"](https://thespinoff.co.nz/atea/14-03-2019/digital-taonga-the-ambitious-bid-to-record-whakapapa-using-blockchain), The Spinoff (2019); ["Inside the fight for Māori data sovereignty"](https://thespinoff.co.nz/atea/29-07-2022/indigenous-data-sovereignty-will-make-the-internet-a-better-place-for-maori), The Spinoff (2022)
+- Mix Irving, [Scuttleverse interview](https://opencollective.com/secure-scuttlebutt-consortium/updates/scuttleverse-newsletter-interviews-ahau) (2021); Setephano Noovao, [Distributed Agent-Centric System for Indigenous Data Sovereignty](https://researchcommons.waikato.ac.nz/bitstreams/04fb0ea9-5e51-4ab3-9bee-28b714d11254/download) (University of Waikato, 2024)
+- Karaitiana Taiuru, [Māori data sovereignty licences](https://www.taiuru.maori.nz/maori-data-sovereignty-licences/), adapted from Te Hiku Media's Kaitiakitanga Licence *(Te Hiku Media's original not yet read)*
+
+**Agreements that are also code.** One signed text that people read and software acts on.
+- Ian Grigg, [The Ricardian Contract](https://nakamotoinstitute.org/the-ricardian-contract/) (1996): "the same document has to be both readable by people and parsable by programs," identified by its hash
+- The [Accord Project](https://www.linuxfoundation.org/press/press-release/linux-foundation-to-host-the-accord-project-to-develop-open-source-framework-for-smart-legal-contracts) and its language [Ergo](https://arxiv.org/pdf/2112.07064), for smart legal contracts. Its "accords" are commercial contracts that execute obligations; Concordance's mostly do not.
+
+**Programmable governance.** Communities writing their own rules for software to apply.
+- Amy X. Zhang, Grant Hugh and Michael Bernstein, [PolicyKit: Building Governance in Online Communities](https://ar5iv.labs.arxiv.org/html/2008.04236) (UIST 2020). Its policies decide whether an action may run; Concordance's provision kinds let only protections do so.
+- MEDLab, [CommunityRule](https://colorado.edu/lab/medlab/2022/05/20/communityrule-refactor-now-online) and [what designing governance should do](https://colorado.edu/lab/medlab/2021/11/01/what-should-interface-designing-governance-do)
+- Nathan Schneider, [Governable Spaces: Democratic Design for Online Life](https://scholar.colorado.edu/concern/books/tt44pq01h) (University of California Press, 2024), on the "implicit feudalism" of online communities; [Metagov](https://www.metagov.org)
+- Joshua Tan et al., [Open Problems in DAOs](https://arxiv.org/html/2310.19201v2) (2024); [The rise and fall of DAOstack](https://peerj.com/articles/cs-3320), on low participation and power following tokens
+- Mark Burgess, [promise theory](https://en.wikipedia.org/wiki/Promise_theory): an agent can promise only its own behaviour *(through a secondary source)*
+
+**Value, care and money.** Projects that count or pay for what Concordance leaves uncounted.
+- Stacco Troncoso and Ann Marie Utratel, [Groove is in the Heart: The DisCO Elements](https://geo.coop/sites/default/files/2021-01/DisCO_Elements_v1-3.pdf) (2020) and [If I Only Had a Heart: A DisCO Manifesto](https://www.tni.org/en/publication/if-i-only-had-a-heart), which count care work so it is seen
+- [Circles UBI](https://www.frontiersin.org/articles/10.3389/fbloc.2024.1362939) and the [Circles Coop case study](https://git.medlab.host/e2c/e2c-how/raw/branch/main/content/case-studies/circlescoop.md), on a trust network for money and why the co-op closed
+
+**Meaning across languages.** Meaning written once and said in many languages, behind Selewa's meaning layer.
+- [Grammatical Framework](https://en.wikipedia.org/wiki/Grammatical_Framework_(programming_language)); Aarne Ranta, [Multilingual Packages of Controlled Languages](https://aclanthology.org/www.mt-archive.info/CNL-2010-Ranta.pdf) (CNL 2010)
+- [Abstract Wikipedia](https://en.wikipedia.org/wiki/Abstract_Wikipedia) *(through a secondary source; its recent status updates not yet read)*
+
 ## Named but not yet checked
 
 These are named in Concordance's documents, but we have not yet found a source we could check. Until we do, they should be described with care and not quoted.
@@ -273,6 +309,7 @@ These are named in Concordance's documents, but we have not yet found a source w
 - **The Great Unity in the Book of Rites** (Liji, "Li Yun"): the online texts we tried were blocked to automated reading.
 - **Bayanihan** (Philippines): we found only popular accounts and a 1959 speech, not a scholarly source.
 - Mutirão is sourced in the [story's notes](stories/the-story-of-concordance.md#notes-and-sources).
+- **Software the design already names:** Radicle, Iroh, Automerge, Ink & Switch's "Local-first software" (2019), Creative Commons' licence layers, Natural Semantic Metalanguage (Wierzbicka and Goddard), Common Pile, Folding@home and Petals. Each should get a checked entry above.
 - **Selewa roots:** the design notes plan to bring commons words such as *ubuntu*, *minga*, *dugnad* and *langar* into Selewa with their origins credited; each should get a checked source here when it is added.
 
 ## Related documents
