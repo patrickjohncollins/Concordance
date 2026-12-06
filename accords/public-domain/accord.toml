@@ -1,0 +1,25 @@
+name = "Public Domain"
+slug = "public-domain"
+kind = "practice"
+version = 2
+grows-from = "charter >= 2"
+licence = "CC0-1.0"
+change-note = "Replaces the Licensing accord: everything is dedicated to the public domain under CC0 1.0, and the name carries no trademark."
+
+[provisions]
+dedication = "CC0-1.0"
+inbound-equals-outbound = true
+trademark = "none"
+records = ["accord.signed"]
+
+[[provisions.rules]]
+kind = "promise"
+says = "contributors confirm each contribution is theirs to give"
+
+[[provisions.rules]]
+kind = "promise"
+says = "contributions are dedicated to the public domain under CC0 1.0"
+
+[[provisions.rules]]
+kind = "promise"
+says = "the works we learn from are credited"

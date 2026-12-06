@@ -2,7 +2,7 @@ name = "Concordance Charter"
 slug = "charter"
 kind = "root"
 version = 3
-licence = "CC-BY-SA-4.0"
+licence = "CC0-1.0"
 change-note = "Opens with a pledge to treat ourselves, each other and the world with love, kindness and respect."
 history = ["history/v1.md", "history/v2.md"]
 

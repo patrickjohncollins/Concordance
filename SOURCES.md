@@ -259,7 +259,7 @@ These traditions belong to living peoples. Concordance learns from principles th
 - Reported falls in reoffending after NVC prison programmes are correlational, not proven effects.
 
 **Sociocracy 3.0.** Consent decisions, roles and domains, and review dates on every agreement.
-- Bockelbrink, Priest and David, [A Practical Guide for Evolving Agile and Resilient Organizations with Sociocracy 3.0](https://patterns.sociocracy30.org/), [CC BY-SA 4.0](https://patterns.sociocracy30.org/license.html). Accords that adapt it carry this credit: "Parts of this accord are adapted from 'A Practical Guide for Evolving Agile and Resilient Organizations with Sociocracy 3.0' by James Priest, Bernhard Bockelbrink and Liliana David (patterns.sociocracy30.org), used under CC BY-SA 4.0."
+- Bockelbrink, Priest and David, [A Practical Guide for Evolving Agile and Resilient Organizations with Sociocracy 3.0](https://patterns.sociocracy30.org/), [CC BY-SA 4.0](https://patterns.sociocracy30.org/license.html). Concordance draws on its ideas and credits it here.
 - Ted Rau, [Sociocracy For All](https://www.sociocracyforall.org/sociocracy/); the [Holacracy Constitution](https://github.com/holacracyone/Holacracy-Constitution/blob/master/Holacracy-Constitution.md) (CC BY-SA; "Holacracy" is a trademark, so no accord uses the name)
 
 **A Pattern Language.** Design as a shared language of small, named patterns that anyone can use and combine.
@@ -320,4 +320,4 @@ These are named in Concordance's documents, but we have not yet found a source w
 
 ## Licence
 
-This page is licensed under [CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0.txt), like the rest of Concordance's documents (see [LICENSING.md](LICENSING.md)). The works it lists keep their own licences and copyrights.
+This page is dedicated to the public domain under [CC0-1.0](LICENSE), like the rest of Concordance (see [PUBLIC-DOMAIN.md](PUBLIC-DOMAIN.md)). The works it lists keep their own licences and copyrights.

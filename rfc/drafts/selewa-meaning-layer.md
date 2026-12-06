@@ -9,7 +9,7 @@ Intended:   Standards track
 Authors:    Patrick Collins
 Created:    2026-11-23
 Updates:    accord-format, rules-and-validation, identity-and-keys, language-and-translation
-Licence:    CC-BY-SA-4.0
+Licence:    CC0-1.0
 Discussion: stewards' circle
 ```
 

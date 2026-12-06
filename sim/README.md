@@ -1,3 +1,3 @@
 # sim
 
-Society simulator, sharing the accord engine with the app (AGPL-3.0-or-later). Nothing here yet.
+Society simulator, sharing the accord engine with the app (CC0-1.0). Nothing here yet.
