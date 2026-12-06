@@ -24,7 +24,7 @@ How Concordance holds faith is set out in [Faith and culture](rfc/drafts/faith-a
 **Early church.** Goods shared by need (Acts 2 and 4); repair in steps, first in private and then with witnesses (Matthew 18:15–16); a guard against people who exploit hospitality; surplus as owed to those in need.
 - Acts 2:44–45 and 4:32–35, [King James Version](https://www.biblegateway.com/passage/?search=Acts+2%3A44-45%3BActs+4%3A32-35&version=KJV)
 - [The Didache](https://www.newadvent.org/fathers/0714.htm), tr. Riddle
-- Basil of Caesarea, homily on Luke 12:18, [excerpt in Plough](https://plough.com/en/topics/faith/devotional-reading/insights-on-building-justice)
+- Basil of Caesarea, ["Liberate Your Wealth"](https://plough.com/en/topics/faith/devotional-reading/insights-on-building-justice), an excerpt in Plough from his homily on Luke 12:18 (the page does not name the homily)
 - John Chrysostom, [Second Discourse on Lazarus and the Rich Man](https://tertullian.org/fathers/chrysostom_four_discourses_02_discourse2.htm)
 - Thomas Aquinas, [Summa Theologiae II-II q.66](https://www.newadvent.org/summa/3066.htm)
 - [The Rule of Augustine](https://faculty.georgetown.edu/jod/augustine/ruleaug.html)
@@ -59,7 +59,7 @@ How Concordance holds faith is set out in [Faith and culture](rfc/drafts/faith-a
 - Eberhard Arnold, ["The First Law in Sannerz"](https://eberhardarnold.com/explore/all-articles/2019/12/11/house-rule.html) and ["Why We Live in Community"](https://www.plough.com/articles/why-we-live-in-community)
 - [Anabaptist readings on community of goods](https://www.plough.com/articles/anabaptist-readings-on-community-of-goods), Plough (Riedemann and Walpot through this collection)
 - [Lakeside Colony of Hutterian Brethren v. Hofer](https://culteducation.com/group/982-hutterites/9947-judgement-of-the-supreme-court-of-canada.html), [1992] 3 SCR 165
-- Dunbar and Sosis, [Optimising human community sizes](https://pmc.ncbi.nlm.nih.gov/articles/PMC5756541) (2018); Benjamin Zablocki, The Joyful Community (1971)
+- Dunbar and Sosis, ["Optimising human community sizes"](https://pmc.ncbi.nlm.nih.gov/articles/PMC5756541) (2018); Benjamin Zablocki, The Joyful Community (1971)
 
 **Religious Society of Friends (Quakers).** Deciding without voting, a clerk who serves the meeting rather than leading it, the clearness committee, and the risk of one person's concern becoming a veto.
 - [Quaker Faith & Practice, 5th edition](https://qfp.quaker.org.uk/chapter/3/), Britain Yearly Meeting, chapters [1](https://qfp.quaker.org.uk/chapter/1/) and [3](https://qfp.quaker.org.uk/chapter/3/)
@@ -155,13 +155,13 @@ How Concordance holds faith is set out in [Faith and culture](rfc/drafts/faith-a
 - Murray Bookchin, ["The Meaning of Confederalism"](https://pzacad.pitzer.edu/Anarchist_Archives/bookchin/gp/perspectives20.html) (1990); ["Libertarian Municipalism: An Overview"](https://theanarchistlibrary.org/library/murray-bookchin-libertarian-municipalism-an-overview.a4.pdf) (1991)
 - Abdullah Öcalan, [Democratic Confederalism](https://archive.org/download/DemocraticConfederalism4thEd/confed_Eng4thweb.pdf) (2011)
 - TEV-DEM, ["The Internal System of the Communes in Rojava"](https://mesopotamia.coop/the-internal-system-of-the-communes-in-rojava/) (2014); [Social Contract](https://rojavainformationcenter.org/storage/2023/12/Social-Contract-English-Final.pdf) (2023)
-- Knapp, Flach and Ayboga, Revolution in Rojava (2016); Wimmer, [Transcience](https://www2.hu-berlin.de/transcience/Vol15_No2_S1_S24.pdf) (2024); Jérôme Baschet, ["The Reorganization of Zapatista Autonomy"](https://theanarchistlibrary.org/library/jerome-baschet-the-reorganization-of-zapatista-autonomy) (2024)
+- Knapp, Flach and Ayboga, Revolution in Rojava (2016); Christopher Wimmer, ["Council democracy and the Social Contract in North and East Syria"](https://www2.hu-berlin.de/transcience/Vol15_No2_S1_S24.pdf), Transcience (2024); Jérôme Baschet, ["The Reorganization of Zapatista Autonomy"](https://theanarchistlibrary.org/library/jerome-baschet-the-reorganization-of-zapatista-autonomy) (2024)
 - Criticism: [Human Rights Watch, Under Kurdish Rule](https://hrw.org/report/2014/06/19/under-kurdish-rule/abuses-pyd-run-enclaves-syria) (2014); Amnesty International (2015)
 
 ## African thought
 
 **Ubuntu.** "A person is a person through other persons": personhood grows through relationship, and justice aims at repair. Care is needed so that repair never becomes pressure to forgive.
-- Thaddeus Metz, ["Toward an African Moral Theory"](https://philarchive.org/archive/METTAA) (2007); Kwame Gyekye, ["Person and Community in African Thought"](https://res.cloudinary.com/segl/image/upload/v1583436111/Gyekye-Communitarianism_ycw6vs.pdf) (2002)
+- Thaddeus Metz, ["Toward an African Moral Theory"](https://philarchive.org/archive/METTAA) (2007; revised edition 2017); Kwame Gyekye, ["Person and Community in African Thought"](https://res.cloudinary.com/segl/image/upload/v1583436111/Gyekye-Communitarianism_ycw6vs.pdf) (2002)
 - Fainos Mangena, ["Hunhu/Ubuntu in the Traditional Thought of Southern Africa"](https://iep.utm.edu/hunhu-ubuntu-southern-african-thought), Internet Encyclopedia of Philosophy
 - [Truth and Reconciliation Commission of South Africa Report, vol. 1, ch. 5, para. 82](https://sabctrc.saha.org.za/reports/volume1/chapter5/subsection10.htm); Nelson Mandela, Long Walk to Freedom (1994)
 - John Mbiti, African Religions and Philosophy (1969) *(through a secondary source)*
@@ -178,9 +178,9 @@ How Concordance holds faith is set out in [Faith and culture](rfc/drafts/faith-a
 These traditions belong to living peoples. Concordance learns from principles they have published for others to read; it does not represent them or reproduce their Law.
 
 **Haudenosaunee (Six Nations).** Two Row: peoples travelling side by side without steering each other's vessels; decisions made with the coming generations in mind; condolence before business. Concordance does not represent or reproduce the Great Law of Peace, and uses none of its titles or ceremonies, such as Clan Mothers, Condolence or wampum.
-- Haudenosaunee Confederacy, ["The Confederacy's Creation"](https://haudenosauneeconfederacy.com/confederacys-creation); Onondaga Nation, ["Two Row Wampum – Guswenta"](https://www.onondaganation.org/culture/wampum/two-row-wampum-belt-guswenta/); Oneida Indian Nation, ["Great Law of Peace"](https://oneida-nsn.gov/our-ways/great-law-of-peace/)
+- Haudenosaunee Confederacy, ["The Confederacy's Creation"](https://haudenosauneeconfederacy.com/confederacys-creation); Onondaga Nation, ["Two Row Wampum – Gaswéñdah"](https://www.onondaganation.org/culture/wampum/two-row-wampum-belt-guswenta/); Oneida Indian Nation, ["Great Law of Peace"](https://oneida-nsn.gov/our-ways/great-law-of-peace/)
 - Oren Lyons, ["Looking Toward the Seventh Generation"](https://nnigovernance.arizona.edu/oren-lyons-looking-toward-seventh-generation) (2008). "Seven generations" is a Haudenosaunee teaching as voiced by Lyons, not a numbered article of the Great Law; Parker's 1916 edition speaks of "the coming generations" (¶28).
-- Nahnda Garlow, ["Condolence Culture"](https://tworowtimes.com/editorial/condolence-culture/), Two Row Times (2016); [The Haudenosaunee Thanksgiving Address](https://www.smithsonianmag.com/blogs/national-museum-american-indian/2018/11/22/haudenosaunee-thanksgiving-address/), National Museum of the American Indian
+- Jonathan Garlow, ["Condolence Culture"](https://tworowtimes.com/editorial/condolence-culture/), Two Row Times (2016); ["Words Spoken Before All Others"](https://www.smithsonianmag.com/blogs/national-museum-american-indian/2018/11/22/haudenosaunee-thanksgiving-address/), National Museum of the American Indian, on the Haudenosaunee Thanksgiving Address
 - Arthur C. Parker, [The Constitution of the Five Nations](https://sourcebooks.web.fordham.edu/mod/iroquois.asp) (1916), cited as "Parker's 1916 edition", one recorded version among several
 - ["A Dish With One Spoon"](https://www.thecanadianencyclopedia.ca/en/article/a-dish-with-one-spoon), The Canadian Encyclopedia: an agreement between the Haudenosaunee and Anishinaabe nations
 - Still to read: Hanni Woodbury, Concerning the League (1992); Kayanesenh Paul Williams, Kayanerenkó:wa (2018)
@@ -192,15 +192,15 @@ These traditions belong to living peoples. Concordance learns from principles th
 
 **Māori tikanga.** Manaakitanga (care and hospitality that lifts others' mana), kaitiakitanga (guardianship), and the hui as a way of deciding together. Tikanga belongs to Māori; Concordance borrows principles, not ceremony.
 - Hirini Moko Mead and Pou Temara, [Statement of Tikanga](https://abuseincare.org.nz/assets/Evidence-library/Part-1/Mead-HM-Temara-P-Statement-of-Tikanga-31-January-2020-SC-49-2019.pdf) (2020)
-- Manuka Hēnare, on the words of Tamati Ranapiri, [Journal of the Polynesian Society](https://thepolynesiansociety.org/index.php/JPS/article/download/374/301) (2018)
+- Mānuka Hēnare, ["Ko te hau tēnā o tō taonga…"](https://thepolynesiansociety.org/index.php/JPS/article/download/374/301), on the words of Tamati Ranapiri, Journal of the Polynesian Society (2018)
 - Māmari Stephens, ["The Norms of Tikanga and the Role of Hui as a Māori Constitutional Tradition"](https://ojs.victoria.ac.nz/vuwlr/article/download/8005/7120/11210), Victoria University of Wellington Law Review (2022); Charles Royal, ["Kaitiakitanga"](https://teara.govt.nz/en/kaitiakitanga-guardianship-and-conservation/page-1), Te Ara (2012)
 - Georgina Stewart, ["The 'Hau' of Research"](https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/917) (2017); Merata Kawharu (2000); Joan Metge, Tuamaka (2010)
 - [Te Mana Raraunga Māori Data Sovereignty Principles](https://online.op.ac.nz/assets/LearningTeachingDevelopment/TMR+Maori+Data+Sovereignty+Principles+Oct+2018.pdf) (2018)
 - Hirini Moko Mead, Tikanga Māori (2003, 2016) *(through a secondary source)*
 
 **Andean communities: ayni, minka and the ayllu.** Labour given and returned in turn, community work days ending in a shared meal, and the community as the unit that holds land. These words belong to the Quechua, Aymara and other communities who still use them. Minka can also become a way to extract unpaid labour, and Concordance does not write *buen vivir* into its Charter.
-- Billie Jean Isbell, [To Defend Ourselves](https://hdl.handle.net/1813/2135); [William Mitchell, Anthropologica](https://revistas.pucp.edu.pe/index.php/anthropologica/article/download/738/712) (1994)
-- A. J. Faas, ["Reciprocity and Vernacular Statecraft"](https://www.sjsu.edu/anthropology/docs/facultypublications/Faas.2017_ReciprocityVernacular.Statecraft.pdf) (2017) and [on minga as mutual aid](https://sapiens.org/culture/minga-mutual-aid), SAPIENS
+- Billie Jean Isbell, [To Defend Ourselves](https://hdl.handle.net/1813/2135); William P. Mitchell, ["Algunos son más iguales que otros"](https://revistas.pucp.edu.pe/index.php/anthropologica/article/download/738/712), Anthropologica (1994)
+- A. J. Faas, ["Reciprocity and Vernacular Statecraft"](https://www.sjsu.edu/anthropology/docs/facultypublications/Faas.2017_ReciprocityVernacular.Statecraft.pdf) (2017) and ["When Disaster Tests the Strength of Human Cooperation"](https://sapiens.org/culture/minga-mutual-aid), SAPIENS
 - Quick and Spartz on sumak kawsay, after Luis Macas of CONAIE (2018); ["Reciprocity—Andean Style"](https://americanindian.si.edu/nk360/inka-water/reciprocity/reciprocity.cshtml), National Museum of the American Indian
 - Orin Starn, ["Antropología andina, 'andinismo' y Sendero Luminoso"](https://dialnet.unirioja.es/descarga/articulo/8462360.pdf) (1992), on romanticising the Andes; Eduardo Gudynas (2011); Constitutions of Ecuador (2008) and Bolivia (2009)
 - Still to read: Enrique Mayer, The Articulated Peasant (2002); Alberti and Mayer (1974)
@@ -223,10 +223,10 @@ These traditions belong to living peoples. Concordance learns from principles th
 
 **The history of mutual aid.** Free African Societies, friendly societies, burial societies, stokvels and the Black Panther Party's survival programmes: people who looked after each other when no one else would. Solidarity, not charity.
 - [The Free African Society](https://www.pbs.org/wgbh/aia/part3/3h465t.html) (1787), PBS
-- David Beito, [From Mutual Aid to the Welfare State](https://uncpress.org/book/9780807848418/from-mutual-aid-to-the-welfare-state/) (2000); Nicholas Broten, [on British friendly societies](https://www.lse.ac.uk/asset-library/information/wp135.pdf) (2010)
+- David Beito, [From Mutual Aid to the Welfare State](https://uncpress.org/book/9780807848418/from-mutual-aid-to-the-welfare-state/) (2000); Nicholas Broten, ["From Sickness to Death: The Financial Viability of the English Friendly Societies"](https://www.lse.ac.uk/asset-library/information/wp135.pdf) (2010)
 - Huey P. Newton, Boston College speech (1970); Bloom and Martin, Black against Empire (2013); Alondra Nelson, Body and Soul (2011)
 - Dean Spade, ["Solidarity Not Charity"](https://theanarchistlibrary.org/library/dean-spade-solidarity-not-charity) (2020) and Mutual Aid (2020)
-- Mould et al., [on mutual aid in the pandemic](https://pmc.ncbi.nlm.nih.gov/articles/PMC9347405/) (2022); Fernandes-Jesus et al. (2021)
+- Oli Mould et al., ["Solidarity, not charity"](https://pmc.ncbi.nlm.nih.gov/articles/PMC9347405/) (2022); Fernandes-Jesus et al. (2021)
 
 **Gift economies and time banks.** Gifting with no expectation of return, giving by need rather than first come, and an hour of help counted the same whoever gives it.
 - [Burning Man's 10 Principles](https://burningman.org/about/10-principles/) (Larry Harvey, 2004); Robert Kozinets (2002)
@@ -251,7 +251,7 @@ These traditions belong to living peoples. Concordance learns from principles th
 - Nils Christie, "Conflicts as Property" (1977) and [Limits to Pain](https://www.prisonpolicy.org/scans/limits_to_pain/chapter11.html); Kay Pranis, [Peacemaking Circles](https://www.nawj.org/uploads/pdf/conferences/2015-Midyear/CLE/peacemaking_circles.pdf)
 - Department of Justice Canada, [Restorative Justice and Indigenous Legal Traditions](https://justice.gc.ca/eng/rp-pr/jr/rjilt-jrtja/p2.html) (2016); [The Four Circles of Hollow Water](https://www.publicsafety.gc.ca/cnt/rsrcs/pblctns/fr-crcls-hllw-wtr/index-en.aspx) (1997)
 - [UN ECOSOC Resolution 2002/12](https://ecosoc.un.org/sites/default/files/documents/2023/resolution-2002-12.pdf); Strang and Sherman, [Campbell review](https://doaj.org/article/a8fe1c7e7bc84b10b7739295a7d9f09d) (2013)
-- Critiques: Julie Stubbs, "Beyond Apology?" (2007); Juan Tauri, [on Indigenous peoples and restorative justice](https://ro.uow.edu.au/sspapers/3003) (2016); Annalise Acorn, Compulsory Compassion (2004)
+- Critiques: Julie Stubbs, "Beyond Apology?" (2007); Juan Marcellus Tauri, ["Indigenous Peoples and the Globalization of Restorative Justice"](https://ro.uow.edu.au/sspapers/3003) (2016); Annalise Acorn, Compulsory Compassion (2004)
 
 **Nonviolent Communication and the Art of Hosting.** Observations, feelings, needs and requests; and hosting conversations through circle, World Café and Open Space.
 - Marshall Rosenberg, Nonviolent Communication, 3rd ed. (2015); [Center for Nonviolent Communication](https://CNVC.org/about/purpose-of-nvc); Miki Kashtan, ["Basic Pitfalls of Using NVC"](https://baynvc.blogspot.com/2012/06/basic-pitfalls-of-using-nvc.html) (2012)
