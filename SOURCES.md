@@ -53,7 +53,7 @@ How Concordance holds faith is set out in [Faith and culture](rfc/drafts/faith-a
 - [Schleitheim Confession](https://courses.washington.edu/hist112/SCHLEITHEIM%20CONFESSION%20OF%20FAITH.htm) (1527); Menno Simons, [Why I Do Not Cease Teaching and Writing](https://en.wikisource.org/wiki/Why_I_Do_Not_Cease_Teaching_and_Writing) (1539)
 - [Mutual Aid](https://gameo.org/index.php?title=Mutual_Aid), Global Anabaptist Mennonite Encyclopedia Online
 - [Confession of Faith in a Mennonite Perspective](https://www.mennoniteusa.org/wp-content/uploads/2024/02/Confession-of-Faith-In-a-Mennonite-Perspective.pdf) (1995)
-- [On historical justice and the legacy of John Howard Yoder](https://divinity.uchicago.edu/sightings/articles/historical-justice-era-metoo-legacies-john-howard-yoder), Sightings, after Rachel Waltner Goossen (2017); Gayle Gerber Koontz, ["Seventy Times Seven"](https://www.goshen.edu/wp-content/uploads/sites/75/2016/06/Jan15GerberKoontz.pdf), Mennonite Quarterly Review (2015)
+- Rachel Waltner Goossen, ["Historical Justice in an Era of #MeToo: Legacies of John Howard Yoder"](https://divinity.uchicago.edu/sightings/articles/historical-justice-era-metoo-legacies-john-howard-yoder), Sightings (2017); Gayle Gerber Koontz, ["Seventy Times Seven"](https://www.goshen.edu/wp-content/uploads/sites/75/2016/06/Jan15GerberKoontz.pdf), Mennonite Quarterly Review (2015)
 
 **Hutterites and the Bruderhof.** Full community of goods, a house rule of speaking directly rather than behind someone's back, and what happens to members who leave.
 - Eberhard Arnold, ["The First Law in Sannerz"](https://eberhardarnold.com/explore/all-articles/2019/12/11/house-rule.html) and ["Why We Live in Community"](https://www.plough.com/articles/why-we-live-in-community)
@@ -66,7 +66,7 @@ How Concordance holds faith is set out in [Faith and culture](rfc/drafts/faith-a
 - John Woolman, [A Plea for the Poor](https://columbiafriendsmeeting.org/wp-content/uploads/2020/08/john_woolman-a_plea_for_the_poor.pdf)
 - Parker Palmer, [The Clearness Committee](https://orsl.stanford.edu/sites/g/files/sbiybj15891/files/media/file/parker-palmer_clearness-committee.pdf)
 - Muers and Burton, ["Can we take the religion out of religious decision-making?"](https://eprints.whiterose.ac.uk/132292/15/Muers-Burton2019_Article_CanWeTakeTheReligionOutOfRelig.pdf) (2019); Francesca Polletta, [Freedom Is an Endless Meeting](https://www.press.uchicago.edu/ucp/books/book/chicago/F/bo3682810.html) (2002)
-- Michael Sheeran, Beyond Majority Rule (1983) *(through a secondary source)*
+- Michael Sheeran, Beyond Majority Rule: Voteless Decisions in the Religious Society of Friends (1983), preface and first chapter read
 
 **Bahá'í Faith.** Consultation that seeks the truth together rather than winning, and elections with no candidates or campaigning. Bahá'u'lláh's call for a universal auxiliary language, taught beside every mother tongue, is one inspiration for Selewa.
 - [Consultation: A Compilation](https://www.bahai.org/library/authoritative-texts/compilations/consultation/consultation.xhtml); [The Sanctity and Nature of Bahá'í Elections](https://www.bahai.org/library/authoritative-texts/compilations/sanctity-nature-bahai-elections/sanctity-nature-bahai-elections.xhtml)
@@ -86,13 +86,25 @@ How Concordance holds faith is set out in [Faith and culture](rfc/drafts/faith-a
 - Jonathan Parry, ["The Gift, the Indian Gift and the 'Indian Gift'"](https://warwick.ac.uk/fac/arts/history/ecc/events/writingrights/workshopprogramme/readingmaterials/parry_-_gift_indian_gift.pdf) (1986); John Cort, ["Intellectual Ahimsa Revisited"](https://api.philpapers.org/rec/CORIAR) (2000); Erica Bornstein, [Disquieting Gifts](https://sup.org/books/rec/?id=18212) (2012)
 - James Laidlaw, Riches and Renunciation (1995) *(through a secondary source)*
 
+**Islam.** Deciding shared affairs by consultation, pooling food and sharing it equally when supplies run short, and endowments held for the public good.
+- Qur'an 42:38, ["conduct their affairs by mutual consultation"](https://quran.com/42/38), tr. Mustafa Khattab (The Clear Quran)
+- Sahih al-Bukhari 2486, [the Ash'ari practice](https://sunnah.com/bukhari:2486): "they would collect all their remaining food in one sheet and then distribute it among themselves equally"
+- Khalil Abdur-Rashid, ["Financing Kindness as a Society: The Rise and Fall of the Waqf as a Central Islamic Philanthropic Institution"](https://www.hks.harvard.edu/publications/financing-kindness-society-rise-and-fall-waqf-central-islamic-philanthropic), Journal of Muslim Philanthropy & Civil Society 5(1) (2021)
+
+**The Buddha's teaching.** The four bases of fellowship, and a sangha's ways of settling disputes face to face.
+- Aṅguttara Nikāya 4.32, ["The Bonds of Fellowship"](https://www.dhammatalks.org/suttas/AN/AN4_32.html), tr. Ṭhānissaro: "Giving, kind words, beneficial help, consistency"
+- Majjhima Nikāya 104, [At Sāmagāma](https://dhamma.gift/bw/mn/mn104.html), tr. Bhikkhu Bodhi: the seven ways of settling disputes, beginning with settlement face to face
+
 **Plum Village (Thich Nhat Hanh).** Beginning Anew and the Peace Treaty as plain practices for repair, and a community's duty to safeguard its members.
 - [The Five Mindfulness Trainings](https://plumvillage.org/mindfulness/the-5-mindfulness-trainings/) and [The Fourteen Mindfulness Trainings](https://plumvillage.org/mindfulness/the-14-mindfulness-trainings/)
 - Thich Nhat Hanh, ["Beginning Anew"](https://www.lionsroar.com/beginning-anew/) (from Teachings on Love, 1998); ["The Peace Treaty"](https://www.parallax.org/mindfulnessbell/article/the-peace-treaty/); ["Sangha Building: Our Noblest Career"](https://plumvillage.org/about/thich-nhat-hanh/letters/sangha-building-our-noblest-career)
 - [The Plum Village Safeguarding Policy](https://plumvillage.org/about/the-plum-village-safeguarding-policy)
-- The "seven practices of reconciliation" are often attributed to Being Peace *(unverified)*.
+- Thich Nhat Hanh describes "seven practices of reconciliation" in [an excerpt published by Beliefnet](https://www.beliefnet.com/faiths/buddhism/2000/08/being-peace.aspx) under the title Being Peace; the page does not name the book, so the attribution to Being Peace is not yet confirmed. The seven practices follow the seven ways of settling disputes in [Majjhima Nikāya 104](https://dhamma.gift/bw/mn/mn104.html).
 
 ## Philosophies and thinkers
+
+**Confucius.** Leading by example and shared custom rather than by laws and punishments.
+- Analects 2.3, [tr. Legge](https://gutenberg.org/cache/epub/4094/pg4094-images.html); Analects 12.13, ["In hearing litigations, I am like any other body"](https://standardebooks.org/ebooks/confucius/analects/james-legge/text/chapter-12), tr. Legge (only this opening line checked)
 
 **Laozi and Zhuangzi.** Leading by not forcing, the usefulness of what is empty, and suspicion of rules that multiply as trust declines.
 - Tao Te Ching, [tr. Legge](https://classics.mit.edu/Lao/taote.mb.txt) (1891); [Zhuangzi](https://theanarchistlibrary.org/library/zhuang-zhou-zhuangzi)
@@ -116,7 +128,7 @@ How Concordance holds faith is set out in [Faith and culture](rfc/drafts/faith-a
 **Simone Weil.** Attention as the rarest form of generosity, and rootedness as a human need.
 - The Need for Roots, tr. Wills (2002); ["Reflections on the Right Use of School Studies"](https://dn760006.eu.archive.org/0/items/Weil1951ReflectionsOnTheRightUseOfSchoolStudiesWithAViewToTheLoveOfGod/Weil%20-%201951%20-%20Reflections%20on%20the%20Right%20Use%20of%20School%20Studies%20With%20a%20View%20To%20the%20Love%20of%20God.pdf); ["Human Personality"](https://autonomies.org/2023/06/simone-weil-la-personne-et-le-sacre-human-personality/)
 - ["Simone Weil"](https://plato.stanford.edu/entries/simone-weil/), Stanford Encyclopedia of Philosophy
-- "Whoever is uprooted himself uproots others" *(unverified)*.
+- "Whoever is uprooted himself uproots others" is widely quoted from The Need for Roots, but we found it only on quotation sites, with no page reference *(unverified)*.
 
 **Ivan Illich.** Convivial tools that people use freely rather than tools that use them, and the unpaid "shadow work" that markets depend on.
 - [Tools for Conviviality](https://arl.human.cornell.edu/linked%20docs/Illich_Tools_for_Conviviality.pdf) (1973); [Deschooling Society](https://theanarchistlibrary.org/library/ivan-illich-deschooling-society) (1971); [Shadow Work](https://theanarchistlibrary.org/library/ivan-illich-shadow-work.html) (1981)
@@ -136,7 +148,7 @@ How Concordance holds faith is set out in [Faith and culture](rfc/drafts/faith-a
 **Peter Kropotkin and Elinor Ostrom.** Cooperation as a force in nature and history, and the design principles by which communities govern shared resources for centuries, including the Valencia Water Tribunal behind the [Open dispute hour](rfc/drafts/cooperative-traditions.md).
 - Peter Kropotkin, [Mutual Aid](https://www.marxists.org/reference/archive/kropotkin-peter/1902/mutual-aid/introduction.htm) (1902); [The Conquest of Bread, chapter 3](https://pzacad.pitzer.edu/Anarchist_Archives/kropotkin/conquest/ch3.html)
 - Stephen Jay Gould, ["Kropotkin Was No Crackpot"](https://www.marxists.org/subject/science/essays/kropotkin.htm) (1988)
-- Elinor Ostrom, Governing the Commons (1990) *(through a secondary source)*; ["Beyond Markets and States"](https://web.pdx.edu/~nwallace/EHP/OstromPolyGov.pdf) (2010)
+- Elinor Ostrom, [Governing the Commons](https://www.thetedkarchive.com/library/elanor-ostrum-et-al-governing-the-commons) (1990): contents and chapter 1 read; chapter 3 covers the Valencia huerta and the eight design principles, which we know through the reviews below *(through a secondary source)*; ["Beyond Markets and States"](https://web.pdx.edu/~nwallace/EHP/OstromPolyGov.pdf) (2010)
 - Cox, Arnold and Villamayor Tomás, ["A Review of Design Principles for Community-based Natural Resource Management"](https://wikis.mit.edu/confluence/download/attachments/142935647/ES-2010-3704%20%281%29.pdf?api=v2) (2010); Wilson, Ostrom and Cox, ["Generalizing the core design principles"](https://ideas.repec.org/a/eee/jeborg/v90y2013isps21-s32.html) (2013)
 
 **Murray Bookchin, Abdullah Öcalan and the Rojava communes.** Confederations of face-to-face assemblies, with delegates who carry a mandate rather than rule, and the gap between that ideal and practice under war.
@@ -152,12 +164,13 @@ How Concordance holds faith is set out in [Faith and culture](rfc/drafts/faith-a
 - Thaddeus Metz, ["Toward an African Moral Theory"](https://philarchive.org/archive/METTAA) (2007); Kwame Gyekye, ["Person and Community in African Thought"](https://res.cloudinary.com/segl/image/upload/v1583436111/Gyekye-Communitarianism_ycw6vs.pdf) (2002)
 - Fainos Mangena, ["Hunhu/Ubuntu in the Traditional Thought of Southern Africa"](https://iep.utm.edu/hunhu-ubuntu-southern-african-thought), Internet Encyclopedia of Philosophy
 - [Truth and Reconciliation Commission of South Africa Report, vol. 1, ch. 5, para. 82](https://sabctrc.saha.org.za/reports/volume1/chapter5/subsection10.htm); Nelson Mandela, Long Walk to Freedom (1994)
-- John Mbiti, African Religions and Philosophy (1969) *(through a secondary source)*; Desmond Tutu, No Future Without Forgiveness (1999) *(through a secondary source)*
+- John Mbiti, African Religions and Philosophy (1969) *(through a secondary source)*
+- Desmond Tutu, No Future Without Forgiveness (London: Rider, 1999), pp. 51–52, on justice as "the healing of breaches, the redressing of imbalances, the restoration of broken relationships", as quoted in ["Forgiveness, reconciliation and justice á la Desmond Tutu"](https://scielo.org.za/scielo.php?script=sci_arttext&pid=S1015-87582022000300008), Acta Theologica (2022) *(through a secondary source)*
 - Heinz Kuckertz on *ilima* work parties, ["Organizing labour forces in Mpondoland"](https://www.cambridge.org/core/journals/africa/article/abs/organizing-labour-forces-in-mpondoland-a-new-perspective-on-workparties/FFEC351E124D0320F0FFE9617F913E64) (1985)
 
 **Julius Nyerere and ujamaa.** Familyhood as the basis of a shared economy, and the lesson that free choice failed once joining was first bought and then forced.
 - Julius Nyerere, ["Ujamaa: The Basis of African Socialism"](https://www.juliusnyerere.org/resources/view/ujamaa_-_the_basis_of_african_socialism_julius_k._nyerere) (1962); [The Arusha Declaration](https://www.marxists.org/subject/africa/nyerere/1967/arusha-declaration.htm) (1967)
-- Andrew Coulson, ["Peasants and Bureaucrats"](https://www.awaazmagazine.com/wp-content/uploads/2021/07/Coulson-Peasants-and-Bureaucrats-2nd-half1975.pdf) (1975); Issa Shivji, [on the village in Nyerere's thought](https://pambazuka.org/node/58040), Pambazuka; Priya Lal, "Self-Reliance and the State" (2012)
+- Andrew Coulson, ["Peasants and Bureaucrats"](https://www.awaazmagazine.com/wp-content/uploads/2021/07/Coulson-Peasants-and-Bureaucrats-2nd-half1975.pdf) (1975); Issa Shivji, ["The village in Mwalimu Nyerere's thought"](https://pambazuka.org/node/58040), Pambazuka; Priya Lal, "Self-Reliance and the State" (2012)
 - James C. Scott, [Seeing Like a State](https://theanarchistlibrary.org/library/james-c-scott-seeing-like-a-state) (1998), introduction
 
 ## Indigenous and land-based traditions
@@ -174,13 +187,13 @@ These traditions belong to living peoples. Concordance learns from principles th
 
 **Robin Wall Kimmerer (Citizen Potawatomi Nation).** The gift economy as a relationship of gratitude and reciprocity with the land, and the Honorable Harvest: take only what is given, use it well, share it.
 - ["The Gift of Strawberries"](https://sites.research.unimelb.edu.au/__data/assets/pdf_file/0011/3451916/The-Gift-of-Strawberries.pdf), from Braiding Sweetgrass (2013)
-- ["The Honorable Harvest"](https://www.dailygood.org/story/1566/the-honorable-harvest-lessons-from-an-indigenous-tradition-of-giving-thanks-robin-wall-kimmerer/), YES! (2015); ["The Serviceberry"](https://emergencemagazine.org/essay/the-serviceberry/), Emergence (2020); ["Speaking of Nature"](https://orionmagazine.org/?p=45426), Orion (2017)
+- "The Honorable Harvest", a chapter of Braiding Sweetgrass, and her essay ["The Honorable Harvest"](https://www.dailygood.org/story/1566/the-honorable-harvest-lessons-from-an-indigenous-tradition-of-giving-thanks-robin-wall-kimmerer/), YES! (2015); ["The Serviceberry"](https://emergencemagazine.org/essay/the-serviceberry/), Emergence (2020); ["Speaking of Nature"](https://orionmagazine.org/?p=45426), Orion (2017)
 - Eve Tuck and K. Wayne Yang, ["Decolonization Is Not a Metaphor"](https://clas.osu.edu/sites/clas.osu.edu/files/Tuck%20and%20Yang%202012%20Decolonization%20is%20not%20a%20metaphor.pdf) (2012), on why borrowing must not become a claim to belong
 
 **Māori tikanga.** Manaakitanga (care and hospitality that lifts others' mana), kaitiakitanga (guardianship), and the hui as a way of deciding together. Tikanga belongs to Māori; Concordance borrows principles, not ceremony.
 - Hirini Moko Mead and Pou Temara, [Statement of Tikanga](https://abuseincare.org.nz/assets/Evidence-library/Part-1/Mead-HM-Temara-P-Statement-of-Tikanga-31-January-2020-SC-49-2019.pdf) (2020)
 - Manuka Hēnare, on the words of Tamati Ranapiri, [Journal of the Polynesian Society](https://thepolynesiansociety.org/index.php/JPS/article/download/374/301) (2018)
-- Māmari Stephens on the hui, [Victoria University of Wellington Law Review](https://ojs.victoria.ac.nz/vuwlr/article/download/8005/7120/11210) (2022); Charles Royal, ["Kaitiakitanga"](https://teara.govt.nz/en/kaitiakitanga-guardianship-and-conservation/page-1), Te Ara (2012)
+- Māmari Stephens, ["The Norms of Tikanga and the Role of Hui as a Māori Constitutional Tradition"](https://ojs.victoria.ac.nz/vuwlr/article/download/8005/7120/11210), Victoria University of Wellington Law Review (2022); Charles Royal, ["Kaitiakitanga"](https://teara.govt.nz/en/kaitiakitanga-guardianship-and-conservation/page-1), Te Ara (2012)
 - Georgina Stewart, ["The 'Hau' of Research"](https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/917) (2017); Merata Kawharu (2000); Joan Metge, Tuamaka (2010)
 - [Te Mana Raraunga Māori Data Sovereignty Principles](https://online.op.ac.nz/assets/LearningTeachingDevelopment/TMR+Maori+Data+Sovereignty+Principles+Oct+2018.pdf) (2018)
 - Hirini Moko Mead, Tikanga Māori (2003, 2016) *(through a secondary source)*
@@ -189,16 +202,16 @@ These traditions belong to living peoples. Concordance learns from principles th
 - Billie Jean Isbell, [To Defend Ourselves](https://hdl.handle.net/1813/2135); [William Mitchell, Anthropologica](https://revistas.pucp.edu.pe/index.php/anthropologica/article/download/738/712) (1994)
 - A. J. Faas, ["Reciprocity and Vernacular Statecraft"](https://www.sjsu.edu/anthropology/docs/facultypublications/Faas.2017_ReciprocityVernacular.Statecraft.pdf) (2017) and [on minga as mutual aid](https://sapiens.org/culture/minga-mutual-aid), SAPIENS
 - Quick and Spartz on sumak kawsay, after Luis Macas of CONAIE (2018); ["Reciprocity—Andean Style"](https://americanindian.si.edu/nk360/inka-water/reciprocity/reciprocity.cshtml), National Museum of the American Indian
-- Orin Starn, ["Missing the Revolution"](https://dialnet.unirioja.es/descarga/articulo/8462360.pdf) (1992), on romanticising the Andes; Eduardo Gudynas (2011); Constitutions of Ecuador (2008) and Bolivia (2009)
+- Orin Starn, ["Antropología andina, 'andinismo' y Sendero Luminoso"](https://dialnet.unirioja.es/descarga/articulo/8462360.pdf) (1992), on romanticising the Andes; Eduardo Gudynas (2011); Constitutions of Ecuador (2008) and Bolivia (2009)
 - Still to read: Enrique Mayer, The Articulated Peasant (2002); Alberti and Mayer (1974)
 
 **Aboriginal and Torres Strait Islander peoples.** Relationship and obligation as the ground of Law; deep listening (dadirri); demand sharing; and keeping knowledge where its owners say it belongs. Kinship here is given by birth and Law, not chosen; Concordance uses no ceremony, kin terms or Welcome to Country of its own, and Traditional Owners are heard on anything touching their Country.
 - Mary Graham, ["Some Thoughts about the Philosophical Underpinnings of Aboriginal Worldviews"](https://australianhumanitiesreview.org/2008/11/01/some-thoughts-about-the-philosophical-underpinnings-of-aboriginal-worldviews/) (1999/2008) and ["The Law of Obligation"](https://www.futuredreaming.org.au/wp-content/uploads/2023/06/Graham_Mary-law_of_obligation.pdf) (2023)
 - Miriam-Rose Ungunmerr-Baumann, ["Dadirri"](https://miriamrosefoundation.org.au/dadirri/)
-- Kerin Coulehan and Waymamba Gaykamaŋu, ["Family Matters"](https://aiatsis.gov.au/sites/default/files/research_pub/euih_ch3_familymatters_2.pdf), AIATSIS
+- Kerin Coulehan and Waymamba Gaykamaŋu, ["Family matters: Yolŋu women and children and rural–urban mobility"](https://aiatsis.gov.au/sites/default/files/research_pub/euih_ch3_familymatters_2.pdf), AIATSIS
 - Terri Janke, [True Tracks](https://openresearch-repository.anu.edu.au/items/33e82631-ee54-4d3b-8306-d75e37f9a23c) (2019); [Maiam nayri Wingara Indigenous Data Sovereignty Communiqué](https://www.aigi.org.au/wp-content/uploads/2022/01/Communique-Indigenous-Data-Sovereignty-Summit-1.pdf) (2018); AIATSIS Code of Ethics (2020)
-- Nicolas Peterson, ["Demand Sharing"](https://openresearch-repository.anu.edu.au/entities/publication/76fcaa3e-5fc7-432f-81a7-587d094458f3) (1993); Jon Altman (2011); Deborah Bird Rose, [Nourishing Terrains](https://ban1080.org.au/s/Nourishing-Terrains-Rose.pdf) (1996); Victor Steffensen, Fire Country (2020)
-- Tyson Yunkaporta, Sand Talk (2019) and Karen Martin, Please Knock Before You Enter (2008) *(through a secondary source)*
+- Nicolas Peterson, ["Demand Sharing: Reciprocity and the Pressure for Generosity among Foragers"](https://openresearch-repository.anu.edu.au/entities/publication/76fcaa3e-5fc7-432f-81a7-587d094458f3) (1993); Jon Altman (2011); Deborah Bird Rose, [Nourishing Terrains](https://ban1080.org.au/s/Nourishing-Terrains-Rose.pdf) (1996); Victor Steffensen, Fire Country (2020)
+- Tyson Yunkaporta, Sand Talk (2019), known through [reading notes](https://lib.fo.am/sand_talk) and interviews, including his advice never to commit all of your cultural knowledge to a print or digital repository *(through a secondary source)*; Karen Martin, Please Knock Before You Enter (2008) *(through a secondary source)*
 
 ## Cooperatives, commons and mutual aid
 
@@ -220,6 +233,14 @@ These traditions belong to living peoples. Concordance learns from principles th
 - [Buy Nothing Project, 10 Rules](https://buynothingproject.org/10-rules) and ["How gifting works"](https://help.buynothingproject.org/article/108-how-gifting-works-on-buy-nothing-not-first-come-first-served)
 - Cahn and Gray, ["The Time Bank Solution"](https://ssir.org/articles/entry/the_time_bank_solution), Stanford Social Innovation Review (2015); [TimeBanks.org](https://timebanks.org/why-we-do-it); Gill Seyfang (2001)
 
+**Work days, burial societies and the Valencia Water Tribunal.** The traditions behind the [Work day, Farewell and grief, and Open dispute hour accords](rfc/drafts/cooperative-traditions.md). Bowen and Gross also record how governments have used gotong royong and dugnad to call on people's labour.
+- John R. Bowen, ["On the Political Construction of Tradition: Gotong Royong in Indonesia"](https://www.cambridge.org/core/product/66BEEF77FDA2E48B6959F909665F417D), Journal of Asian Studies 45(3) (1986)
+- Lena Gross, ["'Not a Major or Complicated Task': Activating Dugnad under COVID-19"](https://cas-sca.journals.uvic.ca/index.php/anthropologica/article/view/1069), Anthropologica (2023)
+- Peter M. Ngau, ["Tensions in Empowerment: The Experience of the Harambee (Self-Help) Movement in Kenya"](https://ideas.repec.org/a/ucp/ecdecc/v35y1987i3p523-38.html), Economic Development and Cultural Change 35(3) (1987); only the citation checked, as no abstract is public
+- Arega Bazezew and Wubliker Chanie, ["Iddirs as Community-based Social Capital in the Amhara Region of Ethiopia"](https://journals.bdu.edu.et/index.php/ejss/article/download/53/96?inline=1), Bahir Dar University; A. Pankhurst and H. Mariam, "The iddir in Ethiopia: Historical development, social function and potential role in HIV/AIDS prevention and control" (2000) *(through a secondary source)*
+- Grietjie Verhoef, ["Savings and survival in a modern African economy"](https://upjournals.up.ac.za/index.php/historia/article/download/1611/1502/6245), Historia 46(2) (2001), on burial societies and stokvels in South Africa
+- UNESCO, ["Irrigators' tribunals of the Spanish Mediterranean coast"](https://ich.unesco.org/en/RL/water-tribunal-of-the-plain-of-valencia-00171) (inscribed 2009): the Water Tribunal settles disputes orally, swiftly and in public
+
 **Commoning.** David Bollier and Silke Helfrich's patterns of commoning gave Concordance much of its vocabulary for shared stewardship.
 - Bollier and Helfrich, [Free, Fair and Alive](https://www.freefairandalive.org/read-it/) (2019), [CC BY-SA 4.0](https://www.boell.de/sites/default/files/free_fair_and_alive_book.pdf)
 
@@ -234,7 +255,7 @@ These traditions belong to living peoples. Concordance learns from principles th
 
 **Nonviolent Communication and the Art of Hosting.** Observations, feelings, needs and requests; and hosting conversations through circle, World Café and Open Space.
 - Marshall Rosenberg, Nonviolent Communication, 3rd ed. (2015); [Center for Nonviolent Communication](https://CNVC.org/about/purpose-of-nvc); Miki Kashtan, ["Basic Pitfalls of Using NVC"](https://baynvc.blogspot.com/2012/06/basic-pitfalls-of-using-nvc.html) (2012)
-- Quick and Sandfort, ["Learning to Facilitate Deliberation"](https://evans.uw.edu/wp-content/uploads/2020/09/learning_to_facilitate.pdf) (2014); Baldwin and Linnea, The Circle Way (2010); Brown and Isaacs, The World Café; Harrison Owen, [Open Space](https://openspaceworld.org/wp2/what-is/)
+- Quick and Sandfort, ["Learning to Facilitate Deliberation: Practicing the Art of Hosting"](https://evans.uw.edu/wp-content/uploads/2020/09/learning_to_facilitate.pdf) (2014); Baldwin and Linnea, The Circle Way (2010); Brown and Isaacs, The World Café; Harrison Owen, [Open Space](https://openspaceworld.org/wp2/what-is/)
 - Reported falls in reoffending after NVC prison programmes are correlational, not proven effects.
 
 **Sociocracy 3.0.** Consent decisions, roles and domains, and review dates on every agreement.
@@ -242,18 +263,16 @@ These traditions belong to living peoples. Concordance learns from principles th
 - Ted Rau, [Sociocracy For All](https://www.sociocracyforall.org/sociocracy/); the [Holacracy Constitution](https://github.com/holacracyone/Holacracy-Constitution/blob/master/Holacracy-Constitution.md) (CC BY-SA; "Holacracy" is a trademark, so no accord uses the name)
 
 **A Pattern Language.** Design as a shared language of small, named patterns that anyone can use and combine.
-- Christopher Alexander et al., [A Pattern Language](https://archive.org/details/eb_A_Pattern_Language/) (1977); [The Oregon Experiment](https://patternlanguage.com/bookstore/oregon-experiment.html); ["A City Is Not a Tree"](https://www.patternlanguage.com/archive/cityisnotatree.html); [The Timeless Way of Building](https://www.dgp.toronto.edu/public_user/modjeska/Cities/alexander.way.intro.quality.html)
+- Christopher Alexander et al., A Pattern Language (Oxford University Press, 1977); [The Oregon Experiment](https://patternlanguage.com/bookstore/oregon-experiment.html); ["A City Is Not a Tree"](https://www.patternlanguage.com/archive/cityisnotatree.html); [The Timeless Way of Building](https://www.dgp.toronto.edu/public_user/modjeska/Cities/alexander.way.intro.quality.html)
 - Alexander's [1996 OOPSLA keynote](https://www.patternlanguage.com/archive/ieee.html); Jane Jacobs, "The Uses of Sidewalks"; Ray Oldenburg on the third place
 
 ## Named but not yet checked
 
-These traditions are named in Concordance's documents or shaped its thinking, but we have not yet checked sources for them. Until we do, they should be described with care and not quoted.
+These are named in Concordance's documents, but we have not yet found a source we could check. Until we do, they should be described with care and not quoted.
 
-- **Islam:** pooling among the Ash'ari, waqf endowments, and shura, consultation (Qur'an 42:38).
-- **Confucian thought:** Analects 2.3 and 12.13, and the Great Unity in the Book of Rites.
-- **The Buddha's teaching:** the four bases of sympathy (Aṅguttara Nikāya 4.32) and the Vinaya's procedures for the sangha.
-- **Community work days:** gotong royong (Indonesia), dugnad (Norway), bayanihan (Philippines) and harambee (Kenya). Mutirão is sourced in the [story's notes](stories/the-story-of-concordance.md#notes-and-sources).
-- **Burial societies and iddir** (Ethiopia), behind the Farewell and grief accord.
+- **The Great Unity in the Book of Rites** (Liji, "Li Yun"): the online texts we tried were blocked to automated reading.
+- **Bayanihan** (Philippines): we found only popular accounts and a 1959 speech, not a scholarly source.
+- Mutirão is sourced in the [story's notes](stories/the-story-of-concordance.md#notes-and-sources).
 - **Selewa roots:** the design notes plan to bring commons words such as *ubuntu*, *minga*, *dugnad* and *langar* into Selewa with their origins credited; each should get a checked source here when it is added.
 
 ## Related documents
